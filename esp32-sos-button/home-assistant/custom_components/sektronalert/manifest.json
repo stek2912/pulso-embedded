@@ -1,0 +1,9 @@
+{
+  "domain": "sektronalert",
+  "name": "SektronAlert (ESP32 Input)",
+  "version": "1.0.0",
+  "documentation": "https://github.com/stek2912/pulso-embedded/tree/main/esp32-sos-button",
+  "requirements": ["pyserial-asyncio==0.6"],
+  "codeowners": [],
+  "iot_class": "local_push"
+}
